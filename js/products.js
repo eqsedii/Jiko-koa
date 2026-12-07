@@ -120,6 +120,60 @@ window.JK_PRODUCTS = [
     points: ["Crank to adjust grilling height", "Ash drawer and storage shelf", "Made for heavy commercial use"],
     sizeLabel: "Model",
     sizes: [{ label: "Standard", price: 25500 }]
+  },
+  {
+    id: "gas-stove",
+    cat: "gas",
+    name: "Gas Stove",
+    tag: "1 to 4 burners",
+    img: "assets/img/gas-stove-1-burner.jpg",
+    desc: "Quick, clean cooking on gas. Choose a single burner for one-pot meals or up to four burners for the whole family kitchen.",
+    points: ["Fast, even flame with easy knob control", "Sturdy pan supports", "Available in 1, 2, 3 and 4 burner models"],
+    sizeLabel: "Burners",
+    sizes: [
+      { label: "1 Burner", price: 1450, img: "assets/img/gas-stove-1-burner.jpg" },
+      { label: "2 Burner", price: 2050, img: "assets/img/gas-stove-2-burner.jpg" },
+      { label: "3 Burner", price: 2500, img: "assets/img/gas-stove-3-burner.jpg" },
+      { label: "4 Burner", price: 3000, img: "assets/img/gas-stove-4-burner.jpg" }
+    ]
+  },
+  {
+    id: "ecoa-pot",
+    cat: "cookware",
+    name: "ECOA Stainless Steel Pot",
+    tag: "1L to 30L",
+    img: "assets/img/ecoa-stainless-pot.jpg",
+    desc: "Durable Ecoa stainless steel pots with lids, from a small family pot to large institution sizes. Easy to clean and built to last.",
+    points: ["Polished stainless steel, rust resistant", "Fitted lid with easy-grip knob", "15 sizes, from 1 to 30 litres"],
+    sizeLabel: "Capacity",
+    sizes: [
+      { label: "1 Litre", price: 450 },
+      { label: "3 Litres", price: 750 },
+      { label: "5 Litres", price: 1050 },
+      { label: "7 Litres", price: 1250 },
+      { label: "9 Litres", price: 1550 },
+      { label: "11 Litres", price: 1750 },
+      { label: "13 Litres", price: 2050 },
+      { label: "15 Litres", price: 2250 },
+      { label: "17 Litres", price: 2550 },
+      { label: "19 Litres", price: 2750 },
+      { label: "21 Litres", price: 3050 },
+      { label: "23 Litres", price: 3250 },
+      { label: "25 Litres", price: 3550 },
+      { label: "27 Litres", price: 3750 },
+      { label: "30 Litres", price: 4050 }
+    ]
+  },
+  {
+    id: "ecoa-pan",
+    cat: "cookware",
+    name: "Ecoa Stainless Steel Pan",
+    tag: "From the makers of Jikokoa",
+    img: "assets/img/ecoa-stainless-pan.jpg",
+    desc: "A strong Ecoa stainless steel frying pan with a long cool-grip handle, ideal for frying, sauteing and everyday cooking.",
+    points: ["Stainless steel, easy to clean", "Long handle for safe handling", "28cm size"],
+    sizeLabel: "Size",
+    sizes: [{ label: "28cm", price: 1050 }]
   }
 ];
 
